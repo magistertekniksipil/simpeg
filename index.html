@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMPEG — Sistem Informasi Pegawai Universitas Janabadra</title>
+  <meta name="description" content="Sistem Informasi Pegawai (dosen dan tenaga kependidikan) Universitas Janabadra">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=100">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d3557'/%3E%3Ccircle cx='16' cy='11' r='5' fill='%23e9a23b'/%3E%3Cpath d='M7 26c0-5 4-8 9-8s9 3 9 8z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar" id="topbar" hidden>
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect width="32" height="32" rx="8" fill="#1d3557"/><circle cx="16" cy="11" r="5" fill="#e9a23b"/><path d="M7 26c0-5 4-8 9-8s9 3 9 8z" fill="#fff"/></svg>
+      </span>
+      <span class="brand-text"><b>SIMPEG</b><small id="brandSub">Universitas Janabadra</small></span>
+    </a>
+    <button class="navtoggle" id="navtoggle" aria-label="Menu">☰</button>
+    <nav class="nav" id="nav"></nav>
+    <div class="usermenu" id="usermenu"></div>
+  </header>
+  <main id="app" class="app"><div class="boot">Memuat SIMPEG…</div></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="modal-root"></div>
+  <script src="config.js?v=100"></script>
+  <script src="karier.js?v=100"></script>
+  <script src="impor.js?v=100"></script>
+  <script src="app.js?v=100"></script>
+</body>
+</html>
